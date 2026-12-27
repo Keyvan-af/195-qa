@@ -13,7 +13,7 @@ def parking_fee(hours):
     return fee
 
 def is_valid_code(code):
-    if len(code) < MIN_LEN:
+    if len(code) < MIN_LEN: 
         return False
     if len(code) > MAX_LEN:
         return False
